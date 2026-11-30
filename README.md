@@ -5,6 +5,7 @@
 
 如果你愿意帮助我测试请加入QQ群：1061912851
 
+更多详情请访问www.godswar.vip
 
 
 感谢OpenAI.com
